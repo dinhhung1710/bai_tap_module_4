@@ -1,0 +1,12 @@
+package hungtd.example.thymeleaf_bt.repository;
+
+import hungtd.example.thymeleaf_bt.entity.Product;
+
+import java.util.List;
+
+public interface IProductRepository {
+    List<Product> findAll();
+    Product findById(Long id);
+    void save(Product product);
+    void update(Long id, Product product);
+}
