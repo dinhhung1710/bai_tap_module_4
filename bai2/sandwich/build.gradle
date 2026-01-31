@@ -3,7 +3,7 @@ plugins {
     id 'war'
 }
 
-group 'hunglcb.example'
+group 'hungtd.example'
 version '1.0-SNAPSHOT'
 
 repositories {
